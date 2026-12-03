@@ -564,10 +564,10 @@
                             <span class="social-platform-icon fb"><i class="fa fa-facebook"></i></span>
                             <div>
                                 <h4 class="social-card-title">Facebook</h4>
-                                <span class="social-card-handle">@manmohansamalji</span>
+                                <span class="social-card-handle">@SamalManmohan7</span>
                             </div>
                         </div>
-                        <a href="https://www.facebook.com/manmohansamalji" target="_blank" rel="noopener noreferrer" class="social-follow-btn fb-btn">
+                        <a href="https://www.facebook.com/SamalManmohan7" target="_blank" rel="noopener noreferrer" class="social-follow-btn fb-btn">
                             Follow Page <i class="fa fa-external-link"></i>
                         </a>
                     </div>
@@ -577,7 +577,7 @@
                             <iframe
                                 id="fb-page-iframe"
                                 title="Manmohan Samal Facebook Page"
-                                src="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2Fmanmohansamalji&tabs=timeline&width=500&height=500&small_header=false&adapt_container_width=true&hide_cover=false&show_facepile=true"
+                                src="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2FSamalManmohan7&tabs=timeline&width=500&height=500&small_header=false&adapt_container_width=true&hide_cover=false&show_facepile=true"
                                 width="500"
                                 height="500"
                                 scrolling="no"
@@ -591,7 +591,7 @@
 
                     <div class="social-card-footer">
                         <span><i class="fa fa-check-circle" style="color:#4e9af8;"></i> Official Facebook Page</span>
-                        <a href="https://www.facebook.com/manmohansamalji" target="_blank" rel="noopener noreferrer">
+                        <a href="https://www.facebook.com/SamalManmohan7" target="_blank" rel="noopener noreferrer">
                             View on Facebook <i class="fa fa-angle-right"></i>
                         </a>
                     </div>
@@ -687,7 +687,7 @@
                 iframe.setAttribute('width', targetWidth);
                 iframe.setAttribute(
                     'src',
-                    'https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2Fmanmohansamalji&tabs=timeline&width=' +
+                    'https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2FSamalManmohan7&tabs=timeline&width=' +
                         targetWidth +
                         '&height=500&small_header=false&adapt_container_width=true&hide_cover=false&show_facepile=true'
                 );

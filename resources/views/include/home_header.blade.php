@@ -15,7 +15,7 @@
             </div>
             <div class="col-md-4 col-sm-12">
                 <div class="top-bar-social">
-                    <a href="https://www.facebook.com/manmohansamalji/" target="_blank"><i class="fa fa-facebook rounded-box"></i></a>
+                    <a href="https://www.facebook.com/SamalManmohan7" target="_blank" rel="noopener noreferrer"><i class="fa fa-facebook rounded-box"></i></a>
                     <a href="https://twitter.com/ManmohanSamal?ref_src=twsrc%5Etfw%7Ctwcamp%5Eembeddedtimeline%7Ctwterm%5Escreen-name%3AManmohanSamal%7Ctwcon%5Es1_c1" target="_blank"><i class="fa fa-twitter rounded-box"></i></a>
                 </div>   
             </div> 
