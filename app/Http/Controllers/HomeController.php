@@ -41,7 +41,7 @@ class HomeController extends Controller
         return view('pages.contact',$data);
     }
     public function is_mobile(){
-        $useragent = $_SERVER['HTTP_USER_AGENT'];
+        $useragent = $_SERVER['HTTP_USER_AGENT'] ?? '';
         $iPod = stripos($useragent, "iPod");
         $iPad = stripos($useragent, "iPad");
         $iPhone = stripos($useragent, "iPhone");
